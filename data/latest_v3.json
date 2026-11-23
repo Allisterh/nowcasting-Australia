@@ -3,8 +3,8 @@
   "status": "ok",
   "basis": "abs_first_print",
   "target": "first_print",
-  "generated_at": "2026-11-16T00:13:02+00:00",
-  "as_of": "2026-11-16",
+  "generated_at": "2026-11-23T01:04:01+00:00",
+  "as_of": "2026-11-23",
   "target_quarter": "2026 Q3",
   "data_through": "2026-10",
   "prev_level": {
@@ -15,27 +15,27 @@
     {
       "quarter": "2026 Q3",
       "kind": "nowcast",
-      "qoq_growth_pct": 0.461,
-      "model_qoq_growth_pct": 0.5241,
-      "annualised_growth_pct": 2.1131,
-      "ci_68_low": 0.0474,
-      "ci_68_high": 0.8586,
+      "qoq_growth_pct": 0.4576,
+      "model_qoq_growth_pct": 0.5207,
+      "annualised_growth_pct": 2.099,
+      "ci_68_low": 0.0446,
+      "ci_68_high": 0.8547,
       "ci_95_low": -0.3641,
-      "ci_95_high": 1.2529,
+      "ci_95_high": 1.2494,
       "months_with_data": 3,
       "release_date": "2026-12-02",
-      "gdp_chain_volume_millions": 702686
+      "gdp_chain_volume_millions": 702661
     },
     {
       "quarter": "2026 Q4",
       "kind": "forecast",
-      "qoq_growth_pct": 0.4592,
-      "model_qoq_growth_pct": 0.5223,
-      "annualised_growth_pct": 2.1055,
-      "ci_68_low": 0.0214,
-      "ci_68_high": 0.8473,
-      "ci_95_low": -0.3853,
-      "ci_95_high": 1.3037,
+      "qoq_growth_pct": 0.4573,
+      "model_qoq_growth_pct": 0.5204,
+      "annualised_growth_pct": 2.0978,
+      "ci_68_low": 0.0184,
+      "ci_68_high": 0.8454,
+      "ci_95_low": -0.3872,
+      "ci_95_high": 1.3045,
       "months_with_data": 1,
       "release_date": "2027-03-03"
     }
@@ -317,6 +317,38 @@
       "data_through": "2026-10",
       "months_with_data": 1,
       "estimate_asof": "2026-09-11"
+    },
+    {
+      "run_date": "2026-11-23",
+      "target_quarter": "2026 Q3",
+      "kind": "nowcast",
+      "qoq_growth_pct": 0.4576,
+      "model_qoq_growth_pct": 0.5207,
+      "bias_correction_pp": 0.0631,
+      "target": "first_print",
+      "ci_95_low": -0.3641,
+      "ci_68_low": 0.0446,
+      "ci_68_high": 0.8547,
+      "ci_95_high": 1.2494,
+      "data_through": "2026-10",
+      "months_with_data": 3,
+      "estimate_asof": "2026-09-11"
+    },
+    {
+      "run_date": "2026-11-23",
+      "target_quarter": "2026 Q4",
+      "kind": "forecast",
+      "qoq_growth_pct": 0.4573,
+      "model_qoq_growth_pct": 0.5204,
+      "bias_correction_pp": 0.0631,
+      "target": "first_print",
+      "ci_95_low": -0.3872,
+      "ci_68_low": 0.0184,
+      "ci_68_high": 0.8454,
+      "ci_95_high": 1.3045,
+      "data_through": "2026-10",
+      "months_with_data": 1,
+      "estimate_asof": "2026-09-11"
     }
   ],
   "next_gdp_release_date": "2026-12-02",
@@ -362,6 +394,6 @@
   "estimate": {
     "estimated_at": "2026-09-11T03:43:25+00:00",
     "asof": "2026-09-11",
-    "age_days": 66
+    "age_days": 73
   }
 }

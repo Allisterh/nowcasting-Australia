@@ -480,6 +480,38 @@
       "ci_68_high": 0.5885,
       "ci_95_low": -0.0053,
       "ci_95_high": 0.7945
+    },
+    {
+      "run_date": "2026-11-23",
+      "target_quarter": "2026 Q3",
+      "kind": "nowcast",
+      "horizon": "current",
+      "qoq_growth_pct": 0.4388,
+      "v2_qoq_growth_pct": 0.42,
+      "v2_run_date": "2026-11-16",
+      "v3_qoq_growth_pct": 0.4576,
+      "months_with_data": 3,
+      "data_through": "2026-10",
+      "ci_68_low": 0.2949,
+      "ci_68_high": 0.5827,
+      "ci_95_low": 0.0875,
+      "ci_95_high": 0.7901
+    },
+    {
+      "run_date": "2026-11-23",
+      "target_quarter": "2026 Q4",
+      "kind": "forecast",
+      "horizon": "next",
+      "qoq_growth_pct": 0.3936,
+      "v2_qoq_growth_pct": 0.33,
+      "v2_run_date": "2026-11-16",
+      "v3_qoq_growth_pct": 0.4573,
+      "months_with_data": 1,
+      "data_through": "2026-10",
+      "ci_68_low": 0.1997,
+      "ci_68_high": 0.5875,
+      "ci_95_low": -0.0063,
+      "ci_95_high": 0.7935
     }
   ]
 }
