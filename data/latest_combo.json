@@ -2,9 +2,9 @@
   "schema": "combo-1",
   "status": "refused",
   "method": "equal-weight average of v2 and v3",
-  "generated_at": "2026-12-07T02:01:13+00:00",
-  "as_of": "2026-12-07",
+  "generated_at": "2026-12-14T09:06:36+00:00",
+  "as_of": "2026-12-14",
   "refusal_reason": "stale input",
-  "refusal_detail": "ANZ-Indeed Job Ads is 97 days old, against a 89-day budget",
+  "refusal_detail": "ANZ-Indeed Job Ads is 104 days old, against a 89-day budget",
   "horizons": []
 }
